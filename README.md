@@ -1,12 +1,3 @@
----
-title: Resume Parser
-emoji: 📄
-colorFrom: blue
-colorTo: green
-sdk: docker
-pinned: false
----
-
 <div align="center">
   <h1>📄 ResumeIQ</h1>
   <p><strong>A lightning-fast, AI-powered resume parsing engine.</strong></p>
